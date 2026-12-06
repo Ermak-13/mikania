@@ -1,0 +1,38 @@
+{
+  "name": "@mikania/ai-matchers",
+  "license": "MIT",
+  "version": "0.1.0",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.json",
+    "prepack": "npm run build",
+    "test": "pnpm build && playwright test --config=playwright.default.config.ts",
+    "test:provider": "pnpm build && playwright test --config=playwright.provider.config.ts",
+    "test:quality": "pnpm build && playwright test --config=playwright.quality.config.ts"
+  },
+  "dependencies": {
+    "openai": "^7.45.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "typescript": "7.0.2"
+  }
+}
