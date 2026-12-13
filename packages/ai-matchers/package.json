@@ -1,7 +1,23 @@
 {
   "name": "@mikania/ai-matchers",
+  "description": "Playwright matchers for evaluating AI-generated text with an LLM judge.",
+  "homepage": "https://mikania.dev/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ermak-13/mikania.git",
+    "directory": "packages/ai-matchers"
+  },
+  "author": "Maksim Yermalovich",
+  "keywords": [
+    "playwright",
+    "llm",
+    "llm-as-a-judge",
+    "ai",
+    "testing",
+    "assertions"
+  ],
   "license": "MIT",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publishConfig": {
     "access": "public"
   },

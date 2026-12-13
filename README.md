@@ -23,7 +23,7 @@ pnpm --filter @mikania/your-package test
 
 ## Mikania site
 
-The site introduces Playwright tools and documents AI Matchers. Package installation and GitHub/npm links remain placeholders until publication.
+The site introduces Playwright tools and documents AI Matchers at [mikania.dev](https://mikania.dev/).
 
 ```sh
 pnpm site:dev
@@ -46,6 +46,8 @@ Build and pack a package from its own directory with `pnpm build` and `pnpm pack
 ## Development
 
 Development takes place in a private Gitea repository. Public source code is published on GitHub.
+
+For provider and quality suite setup, see [Testing AI Matchers](packages/ai-matchers/TESTING.md).
 
 ## License
 

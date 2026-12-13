@@ -28,15 +28,10 @@ The library requires:
 - **Node.js 22 or later**
 - **Playwright Test** — [installation guide](https://playwright.dev/docs/intro)
 
-:::note Not published yet
-The commands below are placeholders showing the intended installation. The package is not available to install yet.
-:::
-
 <Tabs groupId="package-manager">
 <TabItem value="npm" label="npm" default>
 
 ```sh
-# Placeholder — package not published yet
 npm install --save-dev @mikania/ai-matchers
 ```
 
@@ -44,7 +39,6 @@ npm install --save-dev @mikania/ai-matchers
 <TabItem value="pnpm" label="pnpm">
 
 ```sh
-# Placeholder — package not published yet
 pnpm add --save-dev @mikania/ai-matchers
 ```
 
@@ -52,7 +46,6 @@ pnpm add --save-dev @mikania/ai-matchers
 <TabItem value="yarn" label="yarn">
 
 ```sh
-# Placeholder — package not published yet
 yarn add --dev @mikania/ai-matchers
 ```
 
